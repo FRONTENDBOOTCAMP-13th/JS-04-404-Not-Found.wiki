@@ -12,22 +12,6 @@
 | 26 | 27 | 28 | 29 | 30 |
 
 
-<table width="100%">
-  <tr>
-    <th>월</th><th>화</th><th>수</th><th>목</th><th>금</th>
-  </tr>
-  <tr>
-    <td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td align="center"><strong>1</strong></td><td align="center"><strong>2</strong></td>
-  </tr>
-  <tr>
-    <td align="center"><strong>5</strong></td><td align="center"><strong>6</strong></td><td align="center"><strong>7</strong></td><td align="center"><strong>8</strong></td><td align="center"><a href="https://링크"><strong>9</strong></a></td>
-  </tr>
-  ...
-</table>
-
-
-
-
 # 🐸커밋 컨벤션
 | 이모지 | 설명 |
 |--------|------------------------------------------------------------------|
