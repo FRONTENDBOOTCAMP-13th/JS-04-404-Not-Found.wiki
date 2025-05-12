@@ -1,6 +1,7 @@
 # 404 Not Found
 ![teamlogo](https://github.com/user-attachments/assets/a15b3d4a-f94d-4d1d-a0df-de0886901534)
 ## ⬇️프로젝트 결과 바로보기 
+[배포주소 이동](https://pokemon-cc.netlify.app/)<br>
 ```
 https://pokemon-cc.netlify.app/
 ```
