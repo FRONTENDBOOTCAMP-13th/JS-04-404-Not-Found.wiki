@@ -103,4 +103,5 @@ chore | chore/dependency-update | 빌드, 설정, 기타 작업 | chore/dependen
 	</div>
 </body>
 ```
-
+## 컨벤션 관련 특이사항
+- 부득이하게 개발 도중 규칙에 어긋나는 형식,네이밍 사용시 팀원과 상호 협의하에 예외처리한다.
