@@ -1,5 +1,5 @@
 <div align="center">
-<br><br>
+<br>
 멋쟁이 사자처럼 FrontEnd BootCamp 13기 Javascript Project 04Team 404 Not Found  
 
 Team Leader/PM **임한길**  |  Designer/Developer **길인환**  |  PL/Scrum Master **박준환**  |  Team Member **송채은**  
