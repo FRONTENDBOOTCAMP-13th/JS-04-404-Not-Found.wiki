@@ -14,10 +14,11 @@
     <td align="center"><strong>김물범</strong><br>Leader/PM</td>
   </tr>
   <tr>
-    <td align="center"><img src = 'https://github.com/USER/REPO/wiki/testimg.png' width="100"></td>
-    <td align="center"><img src = 'https://github.com/USER/REPO/wiki/testimg.png' width="100"></td>
-    <td align="center"><img src = 'https://github.com/USER/REPO/wiki/testimg.png' width="100"></td>
-    <td align="center"><img src = 'https://github.com/USER/REPO/wiki/testimg.png' width="100"></td>
+
+<td align="center"><img src = 'https://github.com/user-attachments/assets/7f2e9a77-187a-454b-8dd6-9790d8828fb5' width="100"></td>
+<td align="center"><img src = 'https://github.com/user-attachments/assets/7f2e9a77-187a-454b-8dd6-9790d8828fb5' width="100"></td>
+<td align="center"><img src = 'https://github.com/user-attachments/assets/7f2e9a77-187a-454b-8dd6-9790d8828fb5' width="100"></td>
+<td align="center"><img src = 'https://github.com/user-attachments/assets/7f2e9a77-187a-454b-8dd6-9790d8828fb5' width="100"></td>
   </tr>
   <tr>
     <td>
