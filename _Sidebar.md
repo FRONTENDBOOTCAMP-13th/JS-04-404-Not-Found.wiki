@@ -1,4 +1,7 @@
 
+# ➡️링크모음
+- [팀노션](https://www.notion.so/404-Not-Found-1ed73873401a8054aae2cc5bf1d548ed)
+- [팀피그마](https://www.figma.com/design/ckit9TSvsSMkq6zZLx759J/%ED%8F%AC%EC%BC%93%EB%AA%AC?node-id=0-1&t=Wgq5brUrRaLUjQdA-1)
 
 # 🚩데일리 스크럼
 - 주말은 각자 알아서 보내기!
