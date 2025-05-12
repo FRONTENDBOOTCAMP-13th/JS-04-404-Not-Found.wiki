@@ -22,14 +22,13 @@ npm run preview
 ```cli
 npm run dev
 ```
-##
-# 사용언어
+## 사용언어
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 
-# 버전 관리 및 협업 툴
+## 버전 관리 및 협업 툴
 ➡️ [팀노션페이지 이동](https://www.notion.so/404-Not-Found-1ed73873401a8054aae2cc5bf1d548ed)<br>
 ➡️ [피그마 아이디어스케치 이동](https://www.figma.com/design/ckit9TSvsSMkq6zZLx759J/%ED%8F%AC%EC%BC%93%EB%AA%AC?node-id=0-1&t=8HlPSmnAG8kmDQaw-1)<br><br>
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
@@ -38,5 +37,70 @@ npm run dev
 ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
 
+# 코딩컨벤션
+## Git Commit
+>
+> ex) 🔧 깃모지 초기설정
+>
+이모지 | 설명 | 이모지 | 설명
+-- | -- | -- | --
+✨ | 새로운 기능 추가 | 👔 | 비즈니스 로직 수정
+🚧 | 진행중인 작업 | ♻️ | 코드 리팩토링
+🔥 | 파일 삭제 | 🚚 | 파일명 수정/이동
+⚰️ | 코드 정리 | 💄 | UI/Style 추가/수정
+🐛 | 버그 수정 | 📝 | 문서 추가/수정
+➕ | 의존성 추가 | ➖ | 의존성 삭제
+🔧 | 설정파일 추가/수정 |   |  
+```cli
+git add .
+gitmojic -c
+작업에 해당하는 이미지 선택
+커밋 메세지 타이틀 작성
+커밋 메세지 세부내용 작성
+```
 
+##  Git Branc
+>
+> feature/기능-이름이니셜(예: feature/login-pjh)
+>
+브랜치 타입 | 예시 | 설명 | 이니셜 붙인 예시
+-- | -- | -- | --
+feature | feature/login | 새로운 기능 개발 | feature/login-pjh
+fix | fix/login-bug | 버그 수정 | fix/login-bug-pjh
+hotfix | hotfix/payment-error | 긴급 오류 수정 | hotfix/payment-error-pjh
+refactor | refactor/user-service | 코드 리팩토링 | refactor/user-service-pjh
+style | style/header-ui | UI/스타일 수정 | style/header-ui-pjh
+docs | docs/readme-update | 문서 추가, 수정 | docs/readme-update-pjh
+test | test/login-unit | 테스트 코드 추가, 수정 | test/login-unit-pjh
+chore | chore/dependency-update | 빌드, 설정, 기타 작업 | chore/dependency-update-pjh
+## Coding Guide
+- id는  카멜 케이스(Camel case) 규칙으로 작성한다.
+- class는 케밥 케이스(Kebab case) 규칙으로 작성한다.
+- 각 구역별 가독성을 위해 시작 / 끝 영역을 표시한다.
+```html
+<!-- ST: header -->
+<!-- ED: header -->
+
+<!-- ST: 메뉴 리스트 -->
+<!-- ED: 메뉴 리스트 -->
+```
+- 모든 css의 class 명은 css 중첩 및 중복으로 덮여 씌울 가능성을 피하고자, 페이지명 class 안쪽에 중첩하여 작성한다.
+```css
+.page {
+	.login {
+	}
+}
+```
+- HTML작성시 모든 페이지에 공통 디자인 적용 및 중첩 방지를 위해, 페이지명 , inner 클래스를 최상단 부모 node에 추가 해준다.
+```html
+..
+..
+<body>
+	<div class="wrapper">
+		<div class="main inner"> <!-- 메인 페이지일 경우 main 클래스 추가 -->
+	
+		</div>
+	</div>
+</body>
+```
 
