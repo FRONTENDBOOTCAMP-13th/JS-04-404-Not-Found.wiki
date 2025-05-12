@@ -1,6 +1,9 @@
+<div align="center">
 
-<p align="center">
-멋쟁이 사자처럼 FrontEnd BootCamp 13기 Javascript Project 04Team 404 Not Found <br>
-Team Leader/PM **임한길**  |  Designer/Developer **길인환**  |  PL/Scrum Master **박준환**  |  Team Member **송채은**<br>
+멋쟁이 사자처럼 FrontEnd BootCamp 13기 Javascript Project 04Team 404 Not Found  
+
+Team Leader/PM **임한길**  |  Designer/Developer **길인환**  |  PL/Scrum Master **박준환**  |  Team Member **송채은**  
+
 이 프로젝트는 비상업적으로 학습을 목적으로 제작되었으며, 프로젝트에 사용된 모든 리소스는 Nintendo사에서 제공된 OPEN API를 제공받아 제작되었습니다.
-</p>
+
+</div>
