@@ -1,5 +1,5 @@
 # 404 Not Found
-![팀로고](/images/teamlogo.jpg)
+![팀로고](https://github.com/USER/REPO/wiki/teamlogo.jpg)
 ## 팀 소개
 ### 팀목표
 - 즐거움과 성과는 비례한다! 서로 즐겁게 성장하는 팀 **404 Not Found** 입니다.
@@ -14,10 +14,10 @@
     <td align="center"><strong>김물범</strong><br>Leader/PM</td>
   </tr>
   <tr>
-    <td align="center"><img src = '/images/testimg.png' width="100"></td>
-    <td align="center"><img src = '/images/testimg.png' width="100"></td>
-    <td align="center"><img src = '/images/testimg.png' width="100"></td>
-    <td align="center"><img src = '/images/testimg.png' width="100"></td>
+    <td align="center"><img src = 'https://github.com/USER/REPO/wiki/testimg.png' width="100"></td>
+    <td align="center"><img src = 'https://github.com/USER/REPO/wiki/testimg.png' width="100"></td>
+    <td align="center"><img src = 'https://github.com/USER/REPO/wiki/testimg.png' width="100"></td>
+    <td align="center"><img src = 'https://github.com/USER/REPO/wiki/testimg.png' width="100"></td>
   </tr>
   <tr>
     <td>
