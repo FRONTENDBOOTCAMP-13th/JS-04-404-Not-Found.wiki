@@ -1,5 +1,5 @@
 # 404 Not Found
-![팀로고](https://github.com/USER/REPO/wiki/teamlogo.jpg)
+![teamlogo](https://github.com/user-attachments/assets/a15b3d4a-f94d-4d1d-a0df-de0886901534)
 ## 팀 소개
 ### 팀목표
 - 즐거움과 성과는 비례한다! 서로 즐겁게 성장하는 팀 **404 Not Found** 입니다.
