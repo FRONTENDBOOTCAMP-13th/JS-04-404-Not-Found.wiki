@@ -1,0 +1,27 @@
+# Project **[Pokemon CC]**
+- 포켓몬 카드 수집 웹게임 제작 프로젝트
+![projectlogo](https://github.com/user-attachments/assets/d4bada8f-bd89-4c85-820f-2d206c02e2fb)
+## 프로젝트 목적
+- 본 프로젝트는 포켓몬 IP를 활용한 카드수집 웹 게임 개발 프로젝트입니다.
+- 슬롯머신/몬스터볼 뽑기 등 미니게임 2종을 통해 151종의 포켓몬 카드와 숨겨진 히든카드 까지 다양한 카드를 수집하는 재미를 창출해 냅니다.
+- 멋쟁이 사자처럼 FrontEnd BootCamp 13기 학생들의 Javascript/TypeScript의 학습을 가장 우선하여 제작합니다.
+## 유저플로우
+![플로우-차트](https://github.com/user-attachments/assets/fae2453e-ea45-4577-8b90-40225c04f79c)
+## 주요기능
+|인터페이스 설계|카드도감|
+|--------|--------|
+|![게임메인](https://github.com/user-attachments/assets/a60e6900-3d55-4b93-a75f-1c8fcf0fcea2)|![포켓몬도감](https://github.com/user-attachments/assets/e5ab1736-8159-4081-b820-bf491ee40dbf)|
+|사용자 경험(UX) 중심 인터페이스 설계<br>UI반응형 구현<br>메뉴선택시, 게임을 하는듯한 사용자경험 인터페이스개발|카드 수집 및 도감 기능<br>카드 정렬 및 재배치 기능 구현|
+
+|몬스터볼을 뽑아라!|오늘의 포켓몬은 뭘까~요?|
+|--------|--------|
+|![몬스터볼뽑기](https://github.com/user-attachments/assets/1a6ddc98-7947-4533-b1ac-6819aa598005)|![슬롯디자인](https://github.com/user-attachments/assets/eae09178-84ce-4025-921e-112cee0e9ff6)|
+|몬스터볼을 뽑으면, 랜덤으로 포켓몬 카드를 획득하는 미니게임 입니다.|슬롯 머신을 통해, 오늘의 포켓몬과 함께 도감 넘버의 포켓몬 카드를 획득하는 미니게임 입니다.|
+
+## 사용대상자
+>
+> 포켓몬을 사랑하는 누구나...
+>
+## 프로젝트 기간
+- 프로젝트 시작일 : 2025-05-09
+- 프로젝트 마감일 : 2025-05-23
