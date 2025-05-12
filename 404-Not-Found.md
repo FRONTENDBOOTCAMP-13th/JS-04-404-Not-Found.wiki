@@ -6,43 +6,13 @@
 - 모두 각자 다른 포켓몬(?) 4명, **주특기**도 모두 다르다! 팀원의 **부족한점은 보완**하고, 잘하는 점은 **더욱 빛날 수 있도록** 서로를 돕습니다.  
 
 ### 구성원 소개
-<table>
-  <tr>
-    <td align="center"><strong>김물범</strong><br>Leader/PM</td>
-    <td align="center"><strong>김물범</strong><br>Leader/PM</td>
-    <td align="center"><strong>김물범</strong><br>Leader/PM</td>
-    <td align="center"><strong>김물범</strong><br>Leader/PM</td>
-  </tr>
-  <tr>
-
-<td align="center"><img src = 'https://github.com/user-attachments/assets/7f2e9a77-187a-454b-8dd6-9790d8828fb5' width="100"></td>
-<td align="center"><img src = 'https://github.com/user-attachments/assets/7f2e9a77-187a-454b-8dd6-9790d8828fb5' width="100"></td>
-<td align="center"><img src = 'https://github.com/user-attachments/assets/7f2e9a77-187a-454b-8dd6-9790d8828fb5' width="100"></td>
-<td align="center"><img src = 'https://github.com/user-attachments/assets/7f2e9a77-187a-454b-8dd6-9790d8828fb5' width="100"></td>
-  </tr>
-  <tr>
-    <td>
-      <ul>
-      <li>4팀은 디자인도 잘하고</li>
-      <li>개발도 완전 잘하고</li>
-      <li>아이디어도 넘쳐</li>
-      <li>나빼고 우리팀이 ㅋ</li>
-      </ul>
-    </td>
-    <td>
-      - 뭐든지 잘함2
-    </td>
-    <td>
-      - 뭐든지 잘함3
-    </td>
-    <td>
-      - 뭐든지 잘함4
-    </td>
-  </tr>
-</table>
+|**김물범**<br>Leader/PM|**김물범**<br>Leader/PM|**김물범**<br>Leader/PM|**김물범**<br>Leader/PM|
+|----|----|----|----|
+|![001 SPOTTED SEAL 점박이범](https://github.com/user-attachments/assets/32ca8917-3c94-47da-ba32-d0f6598cebf4)|![001 SPOTTED SEAL 점박이범](https://github.com/user-attachments/assets/32ca8917-3c94-47da-ba32-d0f6598cebf4)|![001 SPOTTED SEAL 점박이범](https://github.com/user-attachments/assets/32ca8917-3c94-47da-ba32-d0f6598cebf4)|![001 SPOTTED SEAL 점박이범](https://github.com/user-attachments/assets/32ca8917-3c94-47da-ba32-d0f6598cebf4)|
+|- 이거잘함<br>- 이것도 잘함<br>- 이것도 완전잘함!|뭐든지잘함2|뭐든지잘함3|뭐든지잘함4|
 ---
 ## 프로젝트 개요
-![프로젝트로고](https://github.com/user-attachments/assets/356620e3-97f5-4769-8b39-6cfad4fbb36d)
+![projectlogo](https://github.com/user-attachments/assets/d4bada8f-bd89-4c85-820f-2d206c02e2fb)
 ### 프로젝트 목적
 - 본 프로젝트는 포켓몬 IP를 활용한 카드수집 웹 게임 개발 프로젝트입니다.
 - 슬롯머신/몬스터볼 뽑기 등 미니게임 2종을 통해 151종의 포켓몬 카드와 숨겨진 히든카드 까지 다양한 카드를 수집하는 재미를 창출해 냅니다.
