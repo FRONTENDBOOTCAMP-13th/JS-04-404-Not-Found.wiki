@@ -121,5 +121,11 @@ chore | chore/dependency-update | 빌드, 설정, 기타 작업 | chore/dependen
 	</div>
 </body>
 ```
-## 컨벤션 관련 특이사항
+## 그 외 규칙사항
+- Prettier를 사용하여 일관성을 유지
+- Prettier셋팅의 1탭의 크기는 2공백
+- develop/main 브랜치에 작업금지
+- 개인작업은 issue를 할당받고, 신규 브런치 생성후 작업
+- 모든 작업은 Pull Request(PR) 를 통해 병합
+- PR 작성 시 규격에 맞춰 제출 후, 팀원에게 리뷰를 요청
 - 부득이하게 개발 도중 규칙에 어긋나는 형식,네이밍 사용시 팀원과 상호 협의하에 예외처리한다.
