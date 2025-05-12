@@ -14,28 +14,17 @@
 
 <table width="100%">
   <tr>
-    <th>월</th>
-    <th>화</th>
-    <th>수</th>
-    <th>목</th>
-    <th>금</th>
+    <th>월</th><th>화</th><th>수</th><th>목</th><th>금</th>
   </tr>
   <tr>
-    <td></td><td></td><td></td><td>1</td><td>2</td>
+    <td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td align="center"><strong>1</strong></td><td align="center"><strong>2</strong></td>
   </tr>
   <tr>
-    <td>5</td><td>6</td><td>7</td><td>8</td><td><a href="https://github.com/FRONTENDBOOTCAMP-13th/JS-04-404-Not-Found/wiki/Daily-Scrum#-2025-05-9금">9</a></td>
+    <td align="center"><strong>5</strong></td><td align="center"><strong>6</strong></td><td align="center"><strong>7</strong></td><td align="center"><strong>8</strong></td><td align="center"><a href="https://링크"><strong>9</strong></a></td>
   </tr>
-  <tr>
-    <td><a href="https://github.com/FRONTENDBOOTCAMP-13th/JS-04-404-Not-Found/wiki/Daily-Scrum#-2025-05-12월">12</a></td><td>13</td><td>14</td><td>15</td><td>16</td>
-  </tr>
-  <tr>
-    <td>19</td><td>20</td><td>21</td><td>22</td><td>23</td>
-  </tr>
-  <tr>
-    <td>26</td><td>27</td><td>28</td><td>29</td><td>30</td>
-  </tr>
+  ...
 </table>
+
 
 
 
