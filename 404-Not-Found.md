@@ -1,15 +1,44 @@
 # 404 Not Found
-![팀로고](https://github.com/user-attachments/assets/4b4d5fe2-94f8-4916-9466-8ce994136e5f)
+![팀로고](/images/teamlogo.jpg)
 ## 팀 소개
 ### 팀목표
 - 즐거움과 성과는 비례한다! 서로 즐겁게 성장하는 팀 **404 Not Found** 입니다.
 - 모두 각자 다른 포켓몬(?) 4명, **주특기**도 모두 다르다! 팀원의 **부족한점은 보완**하고, 잘하는 점은 **더욱 빛날 수 있도록** 서로를 돕습니다.  
 
 ### 구성원 소개
-|**김물범**<br>Leader/PM|**김물범**<br>Leader/PM|**김물범**<br>Leader/PM|**김물범**<br>Leader/PM|
-|----|----|----|----|
-|![001 SPOTTED SEAL 점박이범](https://github.com/user-attachments/assets/32ca8917-3c94-47da-ba32-d0f6598cebf4)|![001 SPOTTED SEAL 점박이범](https://github.com/user-attachments/assets/32ca8917-3c94-47da-ba32-d0f6598cebf4)|![001 SPOTTED SEAL 점박이범](https://github.com/user-attachments/assets/32ca8917-3c94-47da-ba32-d0f6598cebf4)|![001 SPOTTED SEAL 점박이범](https://github.com/user-attachments/assets/32ca8917-3c94-47da-ba32-d0f6598cebf4)|
-|- 이거잘함<br>- 이것도 잘함<br>- 이것도 완전잘함!|뭐든지잘함2|뭐든지잘함3|뭐든지잘함4|
+<table>
+  <tr>
+    <td align="center"><strong>김물범</strong><br>Leader/PM</td>
+    <td align="center"><strong>김물범</strong><br>Leader/PM</td>
+    <td align="center"><strong>김물범</strong><br>Leader/PM</td>
+    <td align="center"><strong>김물범</strong><br>Leader/PM</td>
+  </tr>
+  <tr>
+    <td align="center"><img src = '/images/testimg.png' width="100"></td>
+    <td align="center"><img src = '/images/testimg.png' width="100"></td>
+    <td align="center"><img src = '/images/testimg.png' width="100"></td>
+    <td align="center"><img src = '/images/testimg.png' width="100"></td>
+  </tr>
+  <tr>
+    <td>
+      <ul>
+      <li>4팀은 디자인도 잘하고</li>
+      <li>개발도 완전 잘하고</li>
+      <li>아이디어도 넘쳐</li>
+      <li>나빼고 우리팀이 ㅋ</li>
+      </ul>
+    </td>
+    <td>
+      - 뭐든지 잘함2
+    </td>
+    <td>
+      - 뭐든지 잘함3
+    </td>
+    <td>
+      - 뭐든지 잘함4
+    </td>
+  </tr>
+</table>
 ---
 ## 프로젝트 개요
 ![프로젝트로고](https://github.com/user-attachments/assets/356620e3-97f5-4769-8b39-6cfad4fbb36d)
