@@ -37,6 +37,24 @@ npm run dev
 ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
 
+## 폴더구조
+```cli
+📦JS-04-404-Not-Found - 복사본
+ ┣ 📂public
+ ┃ ┗ 📜favicon.svg
+ ┣ 📂src
+ ┃ ┣ 📜main.ts
+ ┃ ┗ 📜style.css
+ ┣ 📜.gitignore
+ ┣ 📜eslint.config.js
+ ┣ 📜index.html
+ ┣ 📜package-lock.json
+ ┣ 📜package.json
+ ┣ 📜prettier.config.js
+ ┣ 📜tsconfig.json
+ ┗ 📜vite.config.js
+```
+
 # 코딩컨벤션
 ## Git Commit
 >
