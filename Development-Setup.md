@@ -39,7 +39,7 @@ npm run dev
 
 ## 폴더구조
 ```cli
-📦JS-04-404-Not-Found - 복사본
+📦JS-04-404-Not-Found
  ┣ 📂public
  ┃ ┗ 📜favicon.svg
  ┣ 📂src
