@@ -4,7 +4,13 @@
 https://pokemon-cc.netlify.app/
 ```
 ## 프로젝트 시작하기
+- 저장소 클론
 ```cli
+git clone https://github.com/FRONTENDBOOTCAMP-13th/JS-04-404-Not-Found.git
+```
+- npm install
+```cli
+npm i
 ```
 ## 프로젝트 환경
 ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
