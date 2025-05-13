@@ -144,10 +144,23 @@ chore | chore/dependency-update | 빌드, 설정, 기타 작업 | chore/dependen
 </body>
 ```
 ## 그 외 규칙사항
+### 공통 포매팅 규칙
 - Prettier를 사용하여 일관성을 유지
 - Prettier셋팅의 1탭의 크기는 2공백
+
+### Git merge/branch 가이드
 - develop/main 브랜치에 작업금지
 - 개인작업은 issue를 할당받고, 신규 브런치 생성후 작업
 - 모든 작업은 Pull Request(PR) 를 통해 병합
 - PR 작성 시 규격에 맞춰 제출 후, 팀원에게 리뷰를 요청
+
+### CSS 작성 가이드
+- css단위는 px로 고정하여 작성합니다.
+- 공통 변수 및 공통 사용 class는 style.css에 작성하여 팀원과 공유하여 사용합니다.
+- 브레이크 포인트는 640px로 
+
+### HTML 작성가이드
+- 모든 페이지의 공통된 UI를 위해 최상단 부모 element에 inner-980 혹은 inner-1240 클래스를 부여합니다.
+
+### 그외
 - 부득이하게 개발 도중 규칙에 어긋나는 형식,네이밍 사용시 팀원과 상호 협의하에 예외처리한다.
