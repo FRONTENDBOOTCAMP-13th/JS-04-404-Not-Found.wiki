@@ -47,11 +47,24 @@ npm run dev
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
 
 ## 폴더구조
-```cli
+```js
 📦JS-04-404-Not-Found
  ┣ 📂public
- ┃ ┗ 📜favicon.svg
+ ┃ ┣ 📜favicon.svg
+ ┃ ┣ 📂fonts //사용 폰트 파일이 모여있는 폴더입니다
  ┣ 📂src
+ ┃ ┣📂pages // 각자 작업할 page가 모여있는 폴더입니다
+ ┃ ┃ ┗📂gacha-game // 예시 폴더입니다. 작업할 페이지명으로 폴더를 생성합니다.
+ ┃ ┃   ┣📜gacha-game.html
+ ┃ ┃   ┣📜gacha-game.css
+ ┃ ┃   ┗📜gacha-game.ts
+ ┃ ┣📂styles
+ ┃ ┃   ┣📜font.css
+ ┃ ┃   ┣📜main.css
+ ┃ ┃   ┗📜reset.css
+ ┃ ┣📂templates
+ ┃ ┃ ┣📂inner-980
+ ┃ ┃ ┗📂inner-1240
  ┃ ┣ 📜main.ts
  ┃ ┗ 📜style.css
  ┣ 📜.gitignore
