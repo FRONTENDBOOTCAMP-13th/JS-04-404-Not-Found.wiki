@@ -3,6 +3,9 @@
 ```
 https://pokemon-cc.netlify.app/
 ```
+## 프로젝트 시작하기
+```cli
+```
 ## 프로젝트 환경
 ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
 ![Perplexity](https://img.shields.io/badge/perplexity-000000?style=for-the-badge&logo=perplexity&logoColor=088F8F)
