@@ -55,16 +55,16 @@ npm run dev
  ┣ 📂src
  ┃ ┣📂pages // 각자 작업할 page가 모여있는 폴더입니다
  ┃ ┃ ┗📂gacha-game // 예시 폴더입니다. 작업할 페이지명으로 폴더를 생성합니다.
- ┃ ┃   ┣📜gacha-game.html
+ ┃ ┃   ┣📜gacha-game.html // 하위에 해당 페이지의 html,css,ts 파일을 생성합니다.
  ┃ ┃   ┣📜gacha-game.css
  ┃ ┃   ┗📜gacha-game.ts
- ┃ ┣📂styles
+ ┃ ┣📂styles // 공통으로 사용되는 css 모음 폴더입니다.
  ┃ ┃   ┣📜font.css
  ┃ ┃   ┣📜main.css
  ┃ ┃   ┗📜reset.css
  ┃ ┣📂templates
- ┃ ┃ ┣📂inner-980
- ┃ ┃ ┗📂inner-1240
+ ┃ ┃ ┣📂inner-980 // 980px 사이즈의 인터페이스 가이드입니다.
+ ┃ ┃ ┗📂inner-1240 // 1240px 사이즈의 인터페이스 가이드입니다.
  ┃ ┣ 📜main.ts
  ┃ ┗ 📜style.css
  ┣ 📜.gitignore
