@@ -1,7 +1,3 @@
-# 🎮 Game Project Code Review 상세 설명서
-
----
-
 ## 🏠 home.ts 코드 리뷰
 
 ### 1. 코드 개요
