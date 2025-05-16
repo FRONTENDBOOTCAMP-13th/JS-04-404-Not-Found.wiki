@@ -15,9 +15,28 @@ const homeMusic = new Audio(homeMusicSrc);
 
 ### 3. 핵심 함수 설명
 ```typescript
-function mouseEnter() { ... }
-function mouseLeave() { ... }
-function startHover() { ... }
+// 마우스 올리고 내렸을 때 동작하는 함수
+function mouseEnter() {
+  pressStart?.classList.add('active'); // before 보이게
+  allowMusic(selectMusic, false); // 효과음 1회
+}
+function mouseLeave() {
+  pressStart?.classList.remove('active'); // before 보이지 않게
+}
+
+// 640기준으로 마우스 이벤트 등록/제거
+function startHover() {
+  const winW: number = window.innerWidth;
+  if (winW > 640) {
+    pressStart?.classList.remove('active');
+    pressStart?.addEventListener('mouseenter', mouseEnter);
+    pressStart?.addEventListener('mouseleave', mouseLeave);
+  } else {
+    pressStart?.removeEventListener('mouseenter', mouseEnter);
+    pressStart?.removeEventListener('mouseleave', mouseLeave);
+    pressStart?.classList.add('active');
+  }
+}
 ```
 - `mouseEnter()`: 버튼 호버 시 active 클래스 추가 & 효과음 재생
 - `mouseLeave()`: active 클래스 제거
@@ -52,7 +71,19 @@ const introMusic = new Audio(introMusicSrc);
 const introNoti = document.querySelector('.music-noti');
 const musicOk = document.querySelector('.music-ok');
 const musicCancle = document.querySelector('.music-cancle');
-const introSwiper = new Swiper('.intro-slide', { ... });
+const introSwiper = new Swiper('.intro-slide', {
+  modules: [Navigation, Autoplay],
+  loop: true, // 무한 루프
+  autoplay: {
+    delay: 3000,
+    disableOnInteraction: false,
+  },
+  speed: 1500,
+  navigation: {
+    nextEl: '.swiper-button-next',
+    prevEl: '.swiper-button-prev',
+  },
+});
 ```
 - `introMusic`: 인트로 배경음악 (볼륨 50%)
 - `introNoti`: 음악 재생 여부를 묻는 다이얼로그
