@@ -13,7 +13,7 @@
 |    |    |    | 1  | 2  |
 | 5  | 6  | 7  | 8  | [9](https://github.com/FRONTENDBOOTCAMP-13th/JS-04-404-Not-Found/wiki/Daily-Scrum#-2025-05-9금) |
 | [12](https://github.com/FRONTENDBOOTCAMP-13th/JS-04-404-Not-Found/wiki/Daily-Scrum#-2025-05-12월) | [13](https://github.com/FRONTENDBOOTCAMP-13th/JS-04-404-Not-Found/wiki/Daily-Scrum#-2025-05-13화) | [14](https://github.com/FRONTENDBOOTCAMP-13th/JS-04-404-Not-Found/wiki/Daily-Scrum#-2025-05-14수) | [15](https://github.com/FRONTENDBOOTCAMP-13th/JS-04-404-Not-Found/wiki/Daily-Scrum#-2025-05-15목) | 16 |
-| 19 | 20 | 21 | 22 | 23 |
+| [19](https://github.com/FRONTENDBOOTCAMP-13th/JS-04-404-Not-Found/wiki/Daily-Scrum#-2025-05-19월) | 20 | 21 | 22 | 23 |
 | 26 | 27 | 28 | 29 | 30 |
 
 
