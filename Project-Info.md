@@ -8,15 +8,18 @@
 ## 유저플로우
 ![플로우-차트](https://github.com/user-attachments/assets/fae2453e-ea45-4577-8b90-40225c04f79c)
 ## 주요기능
-|인터페이스 설계|카드도감|
-|--------|--------|
-|![게임메인](https://github.com/user-attachments/assets/a60e6900-3d55-4b93-a75f-1c8fcf0fcea2)|![포켓몬도감](https://github.com/user-attachments/assets/e5ab1736-8159-4081-b820-bf491ee40dbf)|
-|사용자 경험(UX) 중심 인터페이스 설계<br>UI반응형 구현<br>메뉴선택시, 게임을 하는듯한 사용자경험 인터페이스개발|카드 수집 및 도감 기능<br>카드 정렬 및 재배치 기능 구현|
+<table>
+  <tr>
+    <td>
+      <img src="https://github.com/user-attachments/assets/5919087a-2f7f-4347-ad51-f1c2fdaba369" width="300" />
+    </td>
+    <td width="500">
+      - 해당 게임은 음악이 포함된 웹 게임입니다.<br>
+      - 최초 시작 시, 음악 재생을 원하면 OK, 원하지 않으면 Cancel 클릭
+    </td>
+  </tr>
+</table>
 
-|몬스터볼을 뽑아라!|오늘의 포켓몬은 뭘까~요?|
-|--------|--------|
-|![몬스터볼뽑기](https://github.com/user-attachments/assets/1a6ddc98-7947-4533-b1ac-6819aa598005)|![슬롯디자인](https://github.com/user-attachments/assets/eae09178-84ce-4025-921e-112cee0e9ff6)|
-|몬스터볼을 뽑으면, 랜덤으로 포켓몬 카드를 획득하는 미니게임 입니다.|슬롯 머신을 통해, 오늘의 포켓몬과 함께 도감 넘버의 포켓몬 카드를 획득하는 미니게임 입니다.|
 
 ## 사용대상자
 >
