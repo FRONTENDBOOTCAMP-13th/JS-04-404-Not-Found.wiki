@@ -5,7 +5,12 @@
 - [정보수집](https://www.notion.so/1ed73873401a81be9e0cc4aab7e41a66)
 - [아카이브](https://www.notion.so/Archive-1f173873401a8027baacdf2aaa378d36)
 
-# 🚩데일리 스크럼
+# 🚩 프로젝트 개요
+- [Pokémon Card Collection](https://github.com/FRONTENDBOOTCAMP-13th/JS-04-404-Not-Found/wiki/Project-Info)
+- [프로젝트 목적](https://github.com/FRONTENDBOOTCAMP-13th/JS-04-404-Not-Found/wiki/Project-Info#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%AA%A9%EC%A0%81)
+- [주요기능](https://github.com/FRONTENDBOOTCAMP-13th/JS-04-404-Not-Found/wiki/Project-Info#%EC%A3%BC%EC%9A%94%EA%B8%B0%EB%8A%A5)
+
+# 📅 데일리 스크럼
 - 주말은 각자 알아서 보내기!
 
 | 월 | 화 | 수 | 목 | 금 |
