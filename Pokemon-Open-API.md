@@ -1,3 +1,16 @@
-아직 어떻게 쓰는지 몰라서 일단 비워두겠읍니다 ^0^
-이부분은 사용방법 배우고 작성하거나 준환님.. 이 사용방법 적어주셔도 좋을것같습니다!!!!
-스크럼마스터!!!! 명령을~
+#Pokémon TCG API
+- 도감 번호에 맞는 카드 이미지 호출
+```js
+https://api.pokemontcg.io/v2/cards?q=nationalPokedexNumbers:${dogamNum}
+```
+- 레어카드 우선찾기 조건
+```js
+    const exCard = cardVersion.find(card =>
+      card.rarity?.toLowerCase().includes('ex'),
+    );
+```
+
+# Poké API
+- 포켓몬 정보 호출
+
+https://pokeapi.co/api/v2/pokemon/${pokeNum}
