@@ -1,4 +1,8 @@
 # Pokémon TCG API
+- 사용 api 주소
+```
+https://pokemontcg.io/
+```
 
 - 도감 번호에 맞는 카드 이미지 호출
 ```js
@@ -12,6 +16,11 @@ https://api.pokemontcg.io/v2/cards?q=nationalPokedexNumbers:${dogamNum}
 ```
 
 # Poké API
+- 사용 api 주소
+```
+https://pokeapi.co/
+```
+
 - 포켓몬 정보 호출
 ```js
 https://pokeapi.co/api/v2/pokemon/${pokeNum}
