@@ -1,3 +1,4 @@
+![POKEMON-CARD-COLLECTION-1](https://github.com/user-attachments/assets/e481c0de-9980-42a4-aa45-651a69a7e7be)
 
 # ➡️링크모음
 - [팀노션](https://www.notion.so/404-Not-Found-1ed73873401a8054aae2cc5bf1d548ed)
