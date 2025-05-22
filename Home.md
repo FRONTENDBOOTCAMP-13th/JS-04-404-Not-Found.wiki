@@ -1,5 +1,4 @@
 # 404 Not Found
-![POKEMON-CARD-COLLECTION-1](https://github.com/user-attachments/assets/e481c0de-9980-42a4-aa45-651a69a7e7be)
 
 ## ➡️[프로젝트 결과 바로보기](https://pokemon-cc.netlify.app/)
 [배포주소 이동](https://pokemon-cc.netlify.app/)<br>
