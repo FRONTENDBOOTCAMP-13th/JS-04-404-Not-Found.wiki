@@ -158,6 +158,28 @@
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td>
+      <img src="https://github.com/user-attachments/assets/c1195d7c-6147-4bf0-b7ba-0f842aa5c1b8" width="300" />
+    </td>
+    <td width="500">
+      - 히든캐릭터 용쌤 추가<br>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td>
+      <img src="https://github.com/user-attachments/assets/1d1e29cf-a14d-400c-ba71-e4b3187c27e0" width="300" />
+    </td>
+    <td width="500">
+      - 히든캐릭터 슬비쌤 추가<br>
+    </td>
+  </tr>
+</table>
+
 ## 사용대상자
 >
 > 포켓몬을 사랑하는 누구나...
