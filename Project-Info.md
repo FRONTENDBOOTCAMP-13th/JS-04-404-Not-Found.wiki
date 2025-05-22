@@ -19,6 +19,17 @@
     </td>
   </tr>
 </table>
+<table>
+  <tr>
+    <td>
+      <img src="https://github.com/user-attachments/assets/a13e0307-3ed1-45cf-ad6c-e8198879faa4" width="300" />
+    </td>
+    <td width="500">
+      - 해당 게임은 음악이 포함된 웹 게임입니다.<br>
+      - 최초 시작 시, 음악 재생을 원하면 OK, 원하지 않으면 Cancel 클릭
+    </td>
+  </tr>
+</table>
 
 
 ## 사용대상자
