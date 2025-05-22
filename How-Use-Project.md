@@ -189,5 +189,42 @@
     </td>
   </tr>
 </table>
+
 ## 6. 도감 보는 방법
-## 7. 뱃지 수집 및 게임 상태 확인
+<table>
+  <tr>
+    <td>
+      <img src="https://github.com/user-attachments/assets/f43c0804-6abd-4fe8-b03c-1adcc6c3fd4d" width="300" />
+    </td>
+    <td width="500">
+      - 검색창을 통해 포켓몬을 검색 할 수 있습니다.<br>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td>
+      <img src="https://github.com/user-attachments/assets/e580359b-7842-43b0-802c-5b8123cdce86" width="300" />
+    </td>
+    <td width="500">
+      - 우측 상단의 선택창에서 획득포켓몬과, 미획득 포켓몬을 분류하여 확인 할 수 있습니다.<br>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td>
+      <img src="https://github.com/user-attachments/assets/ddc04d63-9a47-48d3-a489-0a1db6dc8e34" width="300" />
+    </td>
+    <td width="500">
+      - 하단 몬스터볼을 누르면 타입별 포켓몬을 모아 볼 수 있습니다.<br>
+    </td>
+  </tr>
+</table>
+
+## 8. 그 외 의 게임 정보
+- 게임내에서 획득 할 수 있는 포켓몬은 1세대 151마리와 특수 제작한 포켓몬 777,888 번을 포함한 153 마리입니다.
+- 151마리의 모든 포켓몬을 획득하면 미확인 칭호를 획득 할 수있고, 777번 888번 포켓몬은 실제 포켓몬과 관련이 없으나, 보는이가 즐거워지는 이스터 에그 포켓몬 입니다.
+- 획득 해야만, 777,888번 포켓몬의 정체를 알 수 있으니 꼭 획득해 보세요!
