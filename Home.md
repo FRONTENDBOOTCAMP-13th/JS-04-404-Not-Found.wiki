@@ -14,7 +14,7 @@ https://pokemon-cc.netlify.app/
 ### 구성원 소개
 |**임한길**<br>Leader/PM/Developer|**길인환**<br>Designer/Developer|**박준환**<br>PL/Developer|**송채은**<br>Developer|
 |----|----|----|----|
-|![한길](https://github.com/user-attachments/assets/401e3e4e-77d4-486a-b379-ab1e2544918f)|![인환](https://github.com/user-attachments/assets/0751c1fb-8342-4c61-bb0a-037c3bd025c4)|![준환](https://github.com/user-attachments/assets/2a814879-4e7d-48bc-b1f0-717423c502ac)|![채은](https://github.com/user-attachments/assets/162eeeb0-c60a-425d-a566-3aa23a16db0a)|
+|![한길](https://github.com/user-attachments/assets/401e3e4e-77d4-486a-b379-ab1e2544918f)|![인환](https://github.com/user-attachments/assets/0751c1fb-8342-4c61-bb0a-037c3bd025c4)|![준환](https://github.com/user-attachments/assets/162eeeb0-c60a-425d-a566-3aa23a16db0a)|![채은](https://github.com/user-attachments/assets/2a814879-4e7d-48bc-b1f0-717423c502ac)|
 |- 메타몽처럼 다재다능 하다. <br>- 사람들을 이끄는 능력이 있다.|- 윈디처럼 카리스마 있다. <br>- 미적 감각이 뛰어나다.|- 모래두지 처럼 신중하다.<br>- 논리사고가 뛰어나다. |- 야돈처럼 생각이 많다. <br>- 아이디어가 넘쳐난다.|
 
 ### 프로젝트 기간 중 생활규칙
